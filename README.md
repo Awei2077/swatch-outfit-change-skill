@@ -19,7 +19,7 @@
 ### 方式一：一键克隆安装（推荐）
 
 ```bash
-git clone https://github.com/a18367883388/swatch-outfit-change-skill.git
+git clone https://github.com/Awei2077/swatch-outfit-change-skill.git
 ```
 
 将仓库里的 **`swatch-outfit-change/`** 文件夹复制到你常用 AI 工具的 Skills 目录即可：
